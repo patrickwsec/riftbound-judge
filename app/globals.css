@@ -1,0 +1,63 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+:root {
+  --background: #0A0A0F;
+  --foreground: #F0E6D2;
+}
+
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  height: 100%;
+  margin: 0;
+  padding: 0;
+  background: radial-gradient(circle at 10% 20%, #171720 0%, #0A0A0F 90%);
+  color: var(--foreground);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Prevent bounce scroll on iOS */
+html {
+  overflow: hidden;
+  height: 100%;
+}
+
+body {
+  overflow: hidden;
+  height: 100%;
+}
+
+/* Custom scrollbar matching tailwind-scrollbar plugin */
+::-webkit-scrollbar {
+  width: 6px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: rgba(42, 42, 58, 0.5);
+  border-radius: 4px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: rgba(200, 155, 60, 0.5); /* Rift Gold */
+}
+
+/* Glassmorphism utility */
+.glass-panel {
+  background: rgba(17, 17, 24, 0.65);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(200, 155, 60, 0.1);
+  box-shadow: 0 8px 32px 0 rgba(0, 0, 0, 0.5);
+}
+
+/* Textarea auto-resize */
+textarea {
+  field-sizing: content;
+  max-height: 120px;
+}
